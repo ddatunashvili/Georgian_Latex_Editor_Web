@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LaTeX Equation Editor</title>
+
+    <!-- SEO Meta Tags for Facebook -->
+    <meta property="og:title" content="LaTeX ედიტორი" />
+    <meta property="og:description" content="გამოიყენეთ ხელსაწყოების პანელი LaTeX განტოლებების შესაქმნელად." />
+    <meta property="og:image" content="https://latex-editor.renode.space/logo.png" />
+    <meta property="og:url" content="https://latex-editor.renode.space" />
+    <meta property="og:type" content="website" />
+
+    <!-- SEO Meta Tags for Discord -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="LaTeX ედიტორი" />
+    <meta name="twitter:description" content="გამოიყენეთ ხელსაწყოების პანელი LaTeX განტოლებების შესაქმნელად." />
+    <meta name="twitter:image" content="https://latex-editor.renode.space/logo.png" />
+
+    <script src="https://editor.codecogs.com/eqneditor.api.min.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="editor-container">
+        <div class="heading">LaTeX ედიტორი</div>
+        <div class="description">გამოიყენეთ ხელსაწყოების პანელი LaTeX განტოლებების შესაქმნელად.</div>
+        <div id="toolbar"></div>
+        <div id="latexInput"></div>
+        <div id="container">
+            <img crossorigin="anonymous" id="output" alt="LaTeX Output" />
+        </div>
+    </div>
+
+    <!-- Link to Copy and Display LaTeX Image Link -->
+    <div id="export_area" onclick="copyDivToClipboard('export_area')">
+        <span id="latexLink">ლინკი</span>
+    </div>
+
+    <!-- Buttons to Copy and Download the Output Image -->
+    <div id="button-container">
+        <button id="copyButton">კოპირება</button>
+        <span target="_blank" href="" class="down">გადმოწერა</span>
+    </div>
+    <div id="notification" class="notification" style="display: none;">დაკოპირებულია!</div>
+
+    <script src="script.js" type="text/javascript"></script>
+</body>
+
+</html>
